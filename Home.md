@@ -18,12 +18,12 @@ Each page article will cover:
 ## Page Documentation
 Page | Purpose | Documentation
 -- | -- | --
-login.html | Account creation, sign in, and password recovery | [Login Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Login-Page)
-confirmation.html | Account confirmation flow | Confirmation Page
-home.html | Main navigation and role based routing | Home Page
-createClass.html | Teacher class creation and banner selection | Create Class Page
-addClass.html | Student class joining by class code | Add Class Page
-settings.html | User preferences and settings | Settings Page
+`login.html` | Account creation, sign in, and password recovery | [Login Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Login-Page)
+`confirmation.html` | Account confirmation flow | Confirmation Page
+`home.html` | Main navigation and role based routing | Home Page
+`createClass.html` | Teacher class creation and banner selection | Create Class Page
+`addClass.html` | Student class joining by class code | Add Class Page
+`settings.html` | User preferences and settings | Settings Page
 
 ## Shared Code
 - `scripts/utils/userInfo.js` — shared user profile state and setters.
