@@ -1,4 +1,4 @@
-<img width="1360" height="600" alt="image" src="https://github.com/user-attachments/assets/190c0465-978d-46cf-b1e1-7937b2148353" />
+<img width="1360" height="400" alt="image" src="https://github.com/user-attachments/assets/190c0465-978d-46cf-b1e1-7937b2148353" />
 
 # Login Page
 
