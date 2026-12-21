@@ -18,7 +18,7 @@ Each page article will cover:
 ## Page Documentation
 Page | Purpose | Documentation
 -- | -- | --
-login.html | Account creation, sign in, and password recovery | Login Page
+login.html | Account creation, sign in, and password recovery | [Login Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Login-Page)
 confirmation.html | Account confirmation flow | Confirmation Page
 home.html | Main navigation and role based routing | Home Page
 createClass.html | Teacher class creation and banner selection | Create Class Page
