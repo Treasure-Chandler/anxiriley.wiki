@@ -1,4 +1,6 @@
+<p align="center">
 <img width="100" height="100" alt="anxirileyicon" src="https://github.com/user-attachments/assets/35fffc79-dacc-4f96-810b-b1efd4597dc6"/>
+</p>
 
 ## Page Documentation Navigation
 * Login Page
