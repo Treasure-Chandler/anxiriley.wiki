@@ -1,0 +1,9 @@
+<img width="250" height="250" alt="anxirileyicon" src="https://github.com/user-attachments/assets/35fffc79-dacc-4f96-810b-b1efd4597dc6"/>
+
+## Page Documentation Navigation
+* Login Page
+* Confirmation Page
+* Home Page
+* Create Class Page
+* Add Class Page
+* Settings Page
