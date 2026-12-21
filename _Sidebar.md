@@ -4,7 +4,7 @@
 
 ## Page Documentation Navigation
 * [Login Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Login-Page)
-* Confirmation Page
+* [Confirmation Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Confirmation-Page)
 * Home Page
 * Create Class Page
 * Add Class Page
