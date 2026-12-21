@@ -15,7 +15,7 @@ Each page article will cover:
 - Code walkthrough: Key snippets and how data moves through the page.
 - Dependencies: Related scripts, shared utilities, and CSS files.
 
-## Page Documentation Navigation
+## Page Documentation
 Page | Purpose | Documentation
 -- | -- | --
 login.html | Account creation, sign in, and password recovery | Login Page
