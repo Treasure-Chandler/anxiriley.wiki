@@ -33,7 +33,7 @@ Page | Purpose | Documentation
 
 ### Example Code Reference
 For example, the class creation page reads form values when the user submits:
-```javascript
+```js
 createBtn.addEventListener("click", async () => {
     const className = classNameInput.value.trim();
     const classHour = classHourInput.value.trim();
