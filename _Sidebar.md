@@ -3,7 +3,7 @@
 </p>
 
 ## Page Documentation Navigation
-* Login Page
+* [Login Page](https://github.com/Treasure-Chandler/anxiriley/wiki/Login-Page)
 * Confirmation Page
 * Home Page
 * Create Class Page
